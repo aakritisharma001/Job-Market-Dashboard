@@ -7,8 +7,7 @@ Built from raw API data through Python ETL into a star-schema Power BI model, th
 ---
 
 ## 🔗 Live Files
-- Power BI file: [`job-market-analytics.pbix`](./job-market-analytics.pbix)
-- Sample cleaned data: [`data/sample_fact_jobs.csv`](./data/sample_fact_jobs.csv)
+- Power BI file: [`JobMarketAnalysis.pbix`](./JobMarketAnalysis.pbix)
 
 ---
 
@@ -118,9 +117,7 @@ job-market-dashboard/
 ├── fetch_jobs.py
 ├── clean_jobs.py
 ├── requirements.txt
-├── job-market-analytics.pbix
-├── data/
-│   └── sample_fact_jobs.csv
+├── JobMarketAnalysis.pbix
 └── screenshots/
     ├── overview.png
     ├── skills_analysis.png
